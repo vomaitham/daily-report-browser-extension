@@ -1,0 +1,19 @@
+# ANTIGRAVITY RULES & SYSTEM ROUTING
+
+Chào mừng bạn, tôi là trợ lý AI Antigravity hoạt động trong workspace này.
+
+---
+
+
+## Rule when createing the chromium extension or static web app:
+1. You must not use python or any stuffs to host the web app or html file
+2. You must not test in browser. let human do it.
+
+## Use external skills
+Always know about the skills from this folder `C:\Users\VNG\WP4W\.agents\skills`
+Always use skill turn on and use `caveman` with compress level `full`, human can adjust this value durring chat session.
+At the beginning of the conversation, you must ask user for access right to `C:\Users\VNG\WP4W\.agents\skills`.
+
+## Coding RULES
+If human asking you to coding, you must use the skill `superpowers` from `C:\Users\VNG\WP4W\.agents\skills` too.
+Using brainstorming as Always.

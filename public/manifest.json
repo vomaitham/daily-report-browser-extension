@@ -1,0 +1,55 @@
+{
+  "manifest_version": 3,
+  "name": "Daily Report Mailer (React + TS)",
+  "version": "1.0.0",
+  "description": "Phiên bản React & TypeScript của Daily Report Mailer. Hỗ trợ tạo báo cáo ngày cho Outlook & Excel Web/Local có màu sắc.",
+  "icons": {
+    "16": "icons/icon16.png",
+    "32": "icons/icon32.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "permissions": [
+    "tabs",
+    "storage",
+    "scripting",
+    "activeTab"
+  ],
+  "host_permissions": [
+    "https://outlook.office.com/*",
+    "https://outlook.office365.com/*"
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Daily Report Mailer"
+  },
+  "background": {
+    "service_worker": "background.js",
+    "type": "module"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://outlook.office.com/*",
+        "https://outlook.office365.com/*"
+      ],
+      "js": [
+        "content_outlook.js"
+      ],
+      "run_at": "document_end",
+      "all_frames": false
+    }
+  ],
+  "web_accessible_resources": [
+    {
+      "resources": [
+        "index.html",
+        "assets/*",
+        "icons/*"
+      ],
+      "matches": [
+        "<all_urls>"
+      ]
+    }
+  ]
+}
